@@ -1,0 +1,7 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-TARGETDURATION:26
+#EXT-X-MEDIA-SEQUENCE:0
+#EXTINF:25.733333,
+https://raw.githubusercontent.com/Sudantha123/vid-20260517030306/main/index0.ts
+#EXT-X-ENDLIST
